@@ -1,0 +1,4 @@
+interface:
+  display_name: "TDD and Test Standards"
+  short_description: "Enforce TDD, Testcontainers, integration, and E2E rules"
+  default_prompt: "Use $enforce-tdd-testing-standards to implement this change with compliant TDD, integration, and end-to-end coverage."

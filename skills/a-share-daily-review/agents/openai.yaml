@@ -1,0 +1,4 @@
+interface:
+  display_name: "A股每日复盘"
+  short_description: "围绕资金流向复盘A股异动、板块主线与前三龙头，结合金油期货和海外市场"
+  default_prompt: "使用 $a-share-daily-review 生成最近一个已收盘交易日的A股复盘，重点分析资金流向、异动股、主线前三龙头和黄金原油。"
