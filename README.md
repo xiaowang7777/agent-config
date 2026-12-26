@@ -20,11 +20,12 @@ agent-config/
    - 方案设计与编码、测试、工程流程规范
    - 计划模式、自我改进循环、验证与 Bug 修复流程
    - Figma 设计稿绘制与独立审查协同流程
+   - PRD 生成与独立只读审核协同流程
 
 2. **`agents/`（17 个 Subagent）**
-   - 需求与架构：`requirement-code-scanner`、`architect`、`doc-updater`
+   - 需求、PRD 与架构：`requirement-code-scanner`、`architect`、`doc-updater`、`prd-writer`、`prd-reviewer`
    - 开发与构建：`implementation-worker`、`tdd-guide`、`build-error-resolver`、`go-build-resolver`、`refactor-cleaner`、`e2e-runner`
-   - 审查与安全：`code-reviewer`、`adversarial-code-reviewer`、`go-reviewer`、`python-reviewer`、`database-reviewer`、`security-reviewer`
+   - 审查与安全：`code-reviewer`、`adversarial-code-reviewer`、`database-reviewer`、`security-reviewer`
    - 设计协同：`figma-designer`、`figma-design-reviewer`
 
 3. **`skills/`（62 个 Skill）**
