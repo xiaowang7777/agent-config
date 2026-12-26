@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品文案与运营审核"
+  short_description: "按受众编写和审核界面文案，核对商店承诺、隐私披露与运营风险"
+  default_prompt: "使用 $product-copy-review 从目标用户和运营方角度审核这份文案，指出必要披露、可精简内容及可直接替换的措辞。"
